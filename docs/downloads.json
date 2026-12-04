@@ -63,12 +63,12 @@
     "asset": "Chroma-Clash-1.0.0.apk"
   },
   "skizones": {
-    "tag": "v0.42.4",
+    "tag": "v0.42.6",
     "prerelease": true,
-    "url": "https://github.com/chekento/SkiZones/releases/download/v0.42.4/SkiZones-0.42.4-android-arm64.apk",
-    "release": "https://github.com/chekento/SkiZones/releases/tag/v0.42.4",
-    "total": 307,
-    "latest_downloads": 32,
-    "asset": "SkiZones-0.42.4-android-arm64.apk"
+    "url": "https://github.com/chekento/SkiZones/releases/download/v0.42.6/SkiZones-0.42.6-android-arm64.apk",
+    "release": "https://github.com/chekento/SkiZones/releases/tag/v0.42.6",
+    "total": 311,
+    "latest_downloads": 1,
+    "asset": "SkiZones-0.42.6-android-arm64.apk"
   }
 }
