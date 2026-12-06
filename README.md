@@ -42,9 +42,9 @@ Die von mir mit einem GitHub-Stern ausgewählten Projekte. PMDD Cam steht im Fok
 **Dein Berg. Dein Resort. Dein nächster Winter.** Pisten bauen, Lifte betreiben und eine lebendige Alpenwelt mit Gästen, Personal und Wirtschaft entwickeln.
 
 <!-- SKIZONES-DOWNLOAD:START -->
-[![Download SkiZones APK](https://raw.githubusercontent.com/chekento/SkiZones/main/docs/images/download-apk.svg)](https://github.com/chekento/SkiZones/releases/download/v0.42.6/SkiZones-0.42.6-android-arm64.apk)
+[![Download SkiZones APK](https://raw.githubusercontent.com/chekento/SkiZones/main/docs/images/download-apk.svg)](https://github.com/chekento/SkiZones/releases/download/v0.43.0/SkiZones-0.43.0-android-arm64.apk)
 
-[v0.42.6 · Android Preview](https://github.com/chekento/SkiZones/releases/tag/v0.42.6) · [Game & documentation](https://github.com/chekento/SkiZones) · ![316 APK downloads](assets/downloads/skizones.svg)
+[v0.43.0 · Android Preview](https://github.com/chekento/SkiZones/releases/tag/v0.43.0) · [Game & documentation](https://github.com/chekento/SkiZones) · ![319 APK downloads](assets/downloads/skizones.svg)
 <!-- SKIZONES-DOWNLOAD:END -->
 
 **Neu in 0.42.4:** Hotfix für zuverlässiges Speichern und Laden: Eine neuere Tag-9-Sicherung gewinnt gegenüber einer älteren Tag-7-Hauptdatei und wird vor versehentlichem Überschreiben geschützt. Die Android-30/36-, Altspielstands- und Signaturprüfungen sind bestanden. **Als Update installieren – App-Daten nicht löschen.** Die 0.42.3-Verbesserungen an Mitarbeiterwegen, Wirtschaft, Bergrettung und Nacht-Zeitraffer bleiben enthalten.
