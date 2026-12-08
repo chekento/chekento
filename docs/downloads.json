@@ -4,8 +4,8 @@
     "prerelease": true,
     "url": "https://github.com/chekento/PMDDcam/releases/download/v0.4.0/PMDDcam-0.4.0.apk",
     "release": "https://github.com/chekento/PMDDcam/releases/tag/v0.4.0",
-    "total": 6,
-    "latest_downloads": 1,
+    "total": 7,
+    "latest_downloads": 2,
     "asset": "PMDDcam-0.4.0.apk"
   },
   "ai-news": {
@@ -13,8 +13,8 @@
     "prerelease": false,
     "url": "https://github.com/chekento/Ainews/releases/download/android-latest/AI-News.apk",
     "release": "https://github.com/chekento/Ainews/releases/tag/android-latest",
-    "total": 9,
-    "latest_downloads": 1,
+    "total": 10,
+    "latest_downloads": 2,
     "asset": "AI-News.apk"
   },
   "scenic-path": {
@@ -22,8 +22,8 @@
     "prerelease": true,
     "url": "https://github.com/chekento/scenic-path-android/releases/download/v0.7.3-rc4/Scenic-Path-v0.7.3-rc4-debug.apk",
     "release": "https://github.com/chekento/scenic-path-android/releases/tag/v0.7.3-rc4",
-    "total": 15,
-    "latest_downloads": 2,
+    "total": 16,
+    "latest_downloads": 3,
     "asset": "Scenic-Path-v0.7.3-rc4-debug.apk"
   },
   "pizzascan": {
@@ -31,8 +31,8 @@
     "prerelease": true,
     "url": "https://github.com/chekento/Pizzascan/releases/download/v2.3.23/PizzaScan-2.3.23.apk",
     "release": "https://github.com/chekento/Pizzascan/releases/tag/v2.3.23",
-    "total": 3,
-    "latest_downloads": 1,
+    "total": 4,
+    "latest_downloads": 2,
     "asset": "PizzaScan-2.3.23.apk"
   },
   "aievents": {
@@ -40,8 +40,8 @@
     "prerelease": false,
     "url": "https://github.com/chekento/AIevents-/releases/download/v0.5.3/AIevents-latest.apk",
     "release": "https://github.com/chekento/AIevents-/releases/tag/v0.5.3",
-    "total": 7,
-    "latest_downloads": 1,
+    "total": 8,
+    "latest_downloads": 2,
     "asset": "AIevents-latest.apk"
   },
   "labyrinthia": {
@@ -49,8 +49,8 @@
     "prerelease": true,
     "url": "https://github.com/chekento/labyrinthia-endless-maze/releases/download/v2.4.3/Labyrinthia-v2.4.3-debug.apk",
     "release": "https://github.com/chekento/labyrinthia-endless-maze/releases/tag/v2.4.3",
-    "total": 1,
-    "latest_downloads": 1,
+    "total": 2,
+    "latest_downloads": 2,
     "asset": "Labyrinthia-v2.4.3-debug.apk"
   },
   "chroma-clash": {
@@ -58,8 +58,8 @@
     "prerelease": true,
     "url": "https://github.com/chekento/chroma-clash-android/releases/download/v1.0.0/Chroma-Clash-1.0.0.apk",
     "release": "https://github.com/chekento/chroma-clash-android/releases/tag/v1.0.0",
-    "total": 5,
-    "latest_downloads": 5,
+    "total": 6,
+    "latest_downloads": 6,
     "asset": "Chroma-Clash-1.0.0.apk"
   },
   "skizones": {
@@ -67,8 +67,8 @@
     "prerelease": true,
     "url": "https://github.com/chekento/SkiZones/releases/download/v0.43.0/SkiZones-0.43.0-android-arm64.apk",
     "release": "https://github.com/chekento/SkiZones/releases/tag/v0.43.0",
-    "total": 319,
-    "latest_downloads": 2,
+    "total": 320,
+    "latest_downloads": 3,
     "asset": "SkiZones-0.43.0-android-arm64.apk"
   }
 }
