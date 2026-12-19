@@ -24,14 +24,14 @@ Android-Apps und kreative Technologie von Kolja W. Schumann.
 Die von mir mit einem GitHub-Stern ausgewählten Projekte. PMDD Cam steht im Fokus; danach folgen die Apps nach tatsächlichen APK-Downloads. Verfügbare Vorabversionen sind entsprechend gekennzeichnet.
 
 <!-- APP-CATALOG:START -->
-**7 ausgewählte Apps · 53 APK-Downloads**
+**7 ausgewählte Apps · 54 APK-Downloads**
 
 | App | Entdecken | Android-Download | APK-Downloads |
 |---|---|---|---:|
 | **[PMDDcam](https://github.com/chekento/PMDDcam)** | Fotografie mit Wahrnehmungstiefe und kreativen Bildstilen | [↓ v0.4.0 · Preview](https://github.com/chekento/PMDDcam/releases/download/v0.4.0/PMDDcam-0.4.0.apk) | ![7 APK downloads](assets/downloads/pmddcam.svg) |
 | **[Scenic Path](https://github.com/chekento/scenic-path-android)** | Schöne Wege, Sehenswürdigkeiten und neue Perspektiven | [↓ v0.7.3-rc4 · Preview](https://github.com/chekento/scenic-path-android/releases/download/v0.7.3-rc4/Scenic-Path-v0.7.3-rc4-debug.apk) | ![16 APK downloads](assets/downloads/scenic-path.svg) |
 | **[AI News](https://github.com/chekento/Ainews)** | KI-Nachrichten, Quellen und persönliches Themenradar | [↓ android-latest](https://github.com/chekento/Ainews/releases/download/android-latest/AI-News.apk) | ![10 APK downloads](assets/downloads/ai-news.svg) |
-| **[AIevents](https://github.com/chekento/AIevents-)** | KI-Konferenzen, Meetups und Workshops weltweit | [↓ v0.5.3](https://github.com/chekento/AIevents-/releases/download/v0.5.3/AIevents-latest.apk) | ![8 APK downloads](assets/downloads/aievents.svg) |
+| **[AIevents](https://github.com/chekento/AIevents-)** | KI-Konferenzen, Meetups und Workshops weltweit | [↓ v0.5.3](https://github.com/chekento/AIevents-/releases/download/v0.5.3/AIevents-latest.apk) | ![9 APK downloads](assets/downloads/aievents.svg) |
 | **[Chroma Clash](https://github.com/chekento/chroma-clash-android)** | Farbgefühl und Wahrnehmung spielerisch trainieren | [↓ v1.0.0 · Preview](https://github.com/chekento/chroma-clash-android/releases/download/v1.0.0/Chroma-Clash-1.0.0.apk) | ![6 APK downloads](assets/downloads/chroma-clash.svg) |
 | **[PizzaScan](https://github.com/chekento/Pizzascan)** | Pizza und italienische Küche auf der Karte entdecken | [↓ v2.3.23 · Preview](https://github.com/chekento/Pizzascan/releases/download/v2.3.23/PizzaScan-2.3.23.apk) | ![4 APK downloads](assets/downloads/pizzascan.svg) |
 | **[Labyrinthia](https://github.com/chekento/labyrinthia-endless-maze)** | Prozedurale Labyrinthe und Bewegungssteuerung | [↓ v2.4.3 · Preview](https://github.com/chekento/labyrinthia-endless-maze/releases/download/v2.4.3/Labyrinthia-v2.4.3-debug.apk) | ![2 APK downloads](assets/downloads/labyrinthia.svg) |
