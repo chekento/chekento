@@ -13,7 +13,7 @@
     "prerelease": false,
     "url": "https://github.com/chekento/Ainews/releases/download/android-latest/AI-News.apk",
     "release": "https://github.com/chekento/Ainews/releases/tag/android-latest",
-    "total": 10,
+    "total": 11,
     "latest_downloads": 2,
     "asset": "AI-News.apk"
   },
@@ -40,7 +40,7 @@
     "prerelease": false,
     "url": "https://github.com/chekento/AIevents-/releases/download/v0.5.3/AIevents-latest.apk",
     "release": "https://github.com/chekento/AIevents-/releases/tag/v0.5.3",
-    "total": 9,
+    "total": 10,
     "latest_downloads": 2,
     "asset": "AIevents-latest.apk"
   },
